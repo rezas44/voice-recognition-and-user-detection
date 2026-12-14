@@ -1,0 +1,6 @@
+# Voice recordings are personal data
+DataSets/
+
+.venv/
+__pycache__/
+.idea/
